@@ -10,7 +10,7 @@
     <form>
         <div class="card">
             <div class="card-header">
-                <h5>Payment form example</h5>
+                <h5 class="ms-2">Payment form example</h5>
             </div>
             <div class="card-body">
 
@@ -34,9 +34,11 @@
                             <input class="form-control" type="text" name="cvcnumber" id="cvcnumber" placeholder="0000">
                         </div>
                         <div class="col-4">
-                            <label class="form-label" for="amount">Amount</label><br>
-                            <span class="fw-bold">$</span>
-                            <input class="form-control" type="text" name="amount" id="amount" placeholder="Amount">
+                            <label class="form-label" for="amount">Amount</label><br> 
+                            <div class="d-flex align-items-center"> 
+                                <i class="fa-solid fa-dollar-sign"></i>   
+                                <input class="form-control" type="text" name="amount" id="amount" placeholder="Amount">                  
+                            </div>
                         </div>
                     </div>
                     <!--Row 3-->
